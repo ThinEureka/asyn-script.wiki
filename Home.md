@@ -28,7 +28,17 @@ Bjarne Stroustrup advocated in his 4th edition _The C++ Programming Language_.
 
 
 Express ideas directly in code.
+
+
 • Express independent ideas independently in code.
+
+
 • Represent relationships among ideas directly in code.
+
+
 • Combine ideas expressed in code freely – where and only where combinations make sense.
+
+
 • Express simple ideas simply.
+
+
