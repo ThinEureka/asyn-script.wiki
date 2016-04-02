@@ -24,4 +24,11 @@ Even if that didn't bothers you, think about programming a MMORPG, you need to m
 
 
 Neither solution satisfies me, the first one is subject to changes, the codes have to be switched among different places. And behavior tree is rather cumbersome for representing logic. The ideal solution I try to find should follow a standard 
-Bjarne Stroustrup advocated in his 4th edition _The C++ Programming Language_
+Bjarne Stroustrup advocated in his 4th edition _The C++ Programming Language_.
+
+
+Express ideas directly in code.
+• Express independent ideas independently in code.
+• Represent relationships among ideas directly in code.
+• Combine ideas expressed in code freely – where and only where combinations make sense.
+• Express simple ideas simply.
