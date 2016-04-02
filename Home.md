@@ -23,7 +23,7 @@ Now consider that we need to replace it with a GUI version. It means that we hav
 Even if that didn't bothers you, think about programming a MMORPG, you need to model a character's behaviors of different hierarchies like playing walking animation, walking to certain destination, fighting with monsters and accepting and completing a request from NPC. You certainly need to encapsulate each task into an independent abstract to avoid code-coupling. In reality,  a poor design game code would not have anything like that you just write the codes directly the codes jump from callback to callback. And in one with good design, you can see a design pattern called behavior tree comes to rescue. 
 
 
-Neither solution satisfies me, the first one is subject to changes, the codes have to be switched among different places. And behavior tree is rather cumbersome for representing logic. The ideal solution I try to find should follow a standard 
+Neither solution satisfies me, the first one is subject to changes, the codes are poorly readable and have to be switched among different places even if trivial changes are to be made. And behavior tree is rather cumbersome for representing logic. The ideal solution I try to find should follow a standard 
 Bjarne Stroustrup advocated in his 4th edition _The C++ Programming Language_. The following paragraph is extracted from his book.    
 The general ideals for design and programming can be expressed simply:  
 • Express ideas directly in code.  
