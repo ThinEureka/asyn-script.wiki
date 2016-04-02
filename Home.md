@@ -25,6 +25,8 @@ Even if that didn't bothers you, think about programming a MMORPG, you need to m
 
 Neither solution satisfies me, the first one is subject to changes, the codes are poorly readable and have to be switched among different places even if trivial changes are to be made. And behavior tree is rather cumbersome for representing logic. The ideal solution I try to find should follow a standard 
 Bjarne Stroustrup advocated in his 4th edition _The C++ Programming Language_. The following paragraph is extracted from his book.    
+
+
 The general ideals for design and programming can be expressed simply:  
 • Express ideas directly in code.  
 • Express independent ideas independently in code.  
