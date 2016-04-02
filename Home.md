@@ -31,8 +31,7 @@ The general ideals for design and programming can be expressed simply:
 • Represent relationships among ideas directly in code.  
 • Combine ideas expressed in code freely – where and only where combinations make sense.  
 • Express simple ideas simply.  
-Suppose we're using C++, in either solution, we can't express the logic in C++ codes directly or we need to resort to cumbersome behavior tree structures that can't express simple ideas simply.
-
+Suppose we're using C++, in either solution, we can't express the logic in C++ codes directly or we need to resort to cumbersome behavior tree structures that can't express simple ideas simply. The ideal representation of simple logical relation is a function which executes the tasks in sequence or use loop(for or while), conditional(if) statements to control the flow of the codes. But since the introduction of the type two tasks, we can't do that in a single function any more.
 
 
 
