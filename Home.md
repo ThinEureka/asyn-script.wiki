@@ -1,14 +1,22 @@
 Asyn-script is a programming language I invented to solve the difficulties of programming that arise in scenarios like the following one. 
 
-Assume that we are programming in C++, and we need to process tasks that can be categorized into 2 types. The first type includes any task which can be implemented by a C++ function call that carries out the task and returns immediately to the caller. For example, making a character in a game visible belongs to this case, you just need to modify a single property which probably is a Boolean value and return. The second type is a task that can't be simply implemented as a blocking function call in a single-thread context. For example, making a character fading in during a period of time is the second case. Because you need to render the character, and during the fading period, there are other running tasks need to handle as well. So unless this task is spawn to be executed in a separate thread, you can't just do all the fading process in a single function then returns to the caller when the task is complete. Otherwise what you get is just a freeze on the screen. To properly model this behavior, you usually need an additional "update" function to modify the alpha property of the character according to how much time has elapsed each frame when the update function is being called. This way of addressing the second type tasks can be witnessed everywhere such tasks are encountered.
+Assume that we are programming in C++, and we need to process tasks that can be categorized into 2 types. The first type includes any task which can be implemented as a C++ function call that carries out the task and returns immediately to the caller. For example, making a character in a game visible belongs to this case, you just need to modify a single property which probably is a Boolean value and return. The second type is a task that can't be simply implemented as a blocking function call in a single-thread context. For example, making a character fading in during a period of time is the second case. Because you need to render the character, and during the fading period, there are other running tasks need to handle as well. So unless this task is spawn to be executed in a separate thread, you can't just do all the fading process in a single function then returns to the caller when the task is complete. Otherwise what you get is just a freeze on the screen. To properly model this behavior, you usually need an additional "update" function to modify the alpha property of the character according to how much time has elapsed each frame when the update function is being called. This way of addressing the second type tasks can be witnessed everywhere such tasks are encountered.
 
 
-Now here comes the problem. Simple things that involves only processing of a series of tasks of type one just become complicated when some tasks are replaced by tasks of 2nd type. To illustrate my point, suppose we're writing a command line program that logs in to a server. And we demonstrate the process in lua-like pseudo codes.
+Now here comes the problem. Simple things that involve only processing of a series of type one tasks just become complicated when some tasks are replaced by tasks of 2nd type. To illustrate my point, suppose we're writing a command line program that logs in to a server. And we demonstrate the process in lua-like pseudo codes.
 
 
-    var success, user_id, access_token = platform_login(device_id)
-    if (~success) return
-    var success, , game_server_ip = platform_login(user_id, access_token)
+    function log_in(device_id)
+        var success, user_id, access_token = platform_login(device_id)
+        if (!success) return false
+        var success, session_id , game_server_ip = login_server_login(user_id, access_token)
+        if (!success) return false
+        var success, player_info = game_server_login(session_id, game_server_ip, user_id)
+        if (!success) return false
+        return true, player_info
+    end
 
+
+Now consider that we need to replace it with a GUI version. It means that we have to display the progress in GUI panels, and we're not allowed to block the program when we do the platform_login, login_server_login, or game_server_login. Otherwise the user is prevented from doing operations during that process which would takes pretty long time. So these three tasks become type two tasks, which can't be implemented as blocking functions. So we can't implement the processing of the sequence of the tasks in a single function like log_in as well. The codes have to be scattered in several places like the callbacks of result notification of thees tasks. There's nothing wrong with this approach, other than that we can't represent a simple logic in code directly. Now imagine how the complexity is multiplied when we have to deal with different results of the tasks, add retry mechanism into the process, display animations during login progress. Even if that didn't bothers you, think about programming a MMORPG, you need to model a character's behaviors of different hierarchies like playing walking animation, walking to certain destination, fighting with monsters and accepting and completing a request from NPC. You certainly need to encapsulate each task into an independent abstract to avoid code-coupling. 
 
 int x= 5
