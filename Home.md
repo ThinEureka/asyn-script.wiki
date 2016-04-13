@@ -9,7 +9,7 @@ Now here comes the problem. Simple things that involve only processing of a seri
     function log_in(device_id)
         var success, user_id, access_token = platform_login(device_id)
         if (~success) return false
-        var success, session_id , game_server_ip = login_server_login(user_id, access_token)
+        var success, session_id , game_server_ip = user_server_login(user_id, access_token)
         if (~success) return false
         var success, player_info = game_server_login(session_id, game_server_ip, user_id)
         if (~success) return false
