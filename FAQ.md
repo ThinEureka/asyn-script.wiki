@@ -4,7 +4,7 @@ A: No. The purpose of creating this language is to solve problems arising in C++
 
 Q: What can be done with the verbosity of asyn-script syntax ?
 
-A: A full-featured IDE can provide enough code hints. Besides that, the Insert-code-snippets function of some IDE and plugins like Visual Assist can boost coding efficiency when you make the frequent used asyn-script code-snippets as templates and assign shortcuts to them. For example, you can create a code-snippet in  Visual Assist as following, and set fif as its shortcut.
+A: A full-featured IDE can provide enough code hints. Besides that, the Insert-code-snippets function of some IDE and plugins like Visual Assist can boost coding efficiency when you make the frequent used asyn-script code-snippets as templates and assign shortcuts to them. For example, you can create a code-snippet in  Visual Assist as following, and set "if" as its shortcut.
 
     f->IF(condition)_
     {
@@ -12,7 +12,7 @@ A: A full-featured IDE can provide enough code hints. Besides that, the Insert-c
     {
     }f->END_IF()_;
 
-So when you type fif in the code editor next time, the plugin will help you insert the codes with less efforts. The language is evolving as well, some facilities have been added to it to make coding asyn-script easier, and a versatile syntax for supporting compound expressions is under consideration. I can't see where all these efforts finally will lead to. But I'm sure that this language has become easier to use and more powerful than when it was created.
+So when you type "if" in the code editor next time, the plugin will help you insert the codes with less efforts. The language is evolving as well, some facilities have been added to it to make coding asyn-script easier, and a versatile syntax for supporting compound expressions is under consideration. I can't see where all these efforts finally will lead to. But I'm sure that this language has become easier to use and more powerful than when it was created.
 
 
 
