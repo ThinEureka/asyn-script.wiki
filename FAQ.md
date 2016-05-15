@@ -8,7 +8,7 @@ A: A full-featured IDE can provide enough code hints. Besides that, the Insert-c
 
     f->IF(condition)_
     {
-    }f->ELSE_()
+    }f->ELSE_()_
     {
     }f->END_IF()_;
 
