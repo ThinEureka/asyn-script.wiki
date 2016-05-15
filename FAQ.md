@@ -19,7 +19,7 @@ The expression call is the basic building unit of asyn-script code.
 
     f->EXPRESS([this](asys::Executable* executable){
        //type C++ code here.
-       return asys::RetCode::code_done;
+       return asys::CodeFlow::next;
     })_;
 
 And the code snippet of creating a asyn-function with pseudo-C++ syntax. 
