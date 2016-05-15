@@ -4,7 +4,7 @@ A: No. The purpose of creating this language is to solve problems arising in C++
 
 Q: What can be done with the verbosity of asyn-script syntax ?
 
-A: A full-featured IDE can provide enough code hints. Besides that, the Insert-code-snippets function of some IDE and plugins like Visual Assist can boost coding efficiency when you make the frequent used asyn-script code-snippets as templates and assign shortcuts to insert them into the code editor. For example, you can create a code-snippet in  Visual Assist as following, and set fif as its shortcut.
+A: A full-featured IDE can provide enough code hints. Besides that, the Insert-code-snippets function of some IDE and plugins like Visual Assist can boost coding efficiency when you make the frequent used asyn-script code-snippets as templates and assign shortcuts to them. For example, you can create a code-snippet in  Visual Assist as following, and set fif as its shortcut.
 
     f->IF(condition)_
     {
