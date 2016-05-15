@@ -30,7 +30,7 @@ And the code snippet of creating a asyn-function with pseudo-C++ syntax.
 
     f = new asys::FunctionCode();
     {
-	f->INPUT(param)_;
+	  f->INPUT(param)_;
     }
 
     return f;
