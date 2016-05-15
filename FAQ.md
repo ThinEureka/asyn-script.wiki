@@ -12,7 +12,7 @@ A: A full-featured IDE can provide enough code hints. Besides that, the Insert-c
     {
     }f->END_IF()_;
 
-So when you type fif in the code editor next time, the plugin will help you insert the codes with less efforts. The language is evolving as well, some facilities have been added to it to make coding asyn-script easier, and a versatile syntax for supporting compound expressions is under consideration. I can't see where all these efforts finally will lead to. But I'm sure that this language has become easier and more powerful than when it was created.
+So when you type fif in the code editor next time, the plugin will help you insert the codes with less efforts. The language is evolving as well, some facilities have been added to it to make coding asyn-script easier, and a versatile syntax for supporting compound expressions is under consideration. I can't see where all these efforts finally will lead to. But I'm sure that this language has become easier to use and more powerful than when it was created.
 
 
 
