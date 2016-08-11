@@ -14,10 +14,10 @@ A: A full-featured IDE can provide enough code hints. Besides that, the Insert-c
 
 So when you type "if" in the code editor next time, the plugin will help you insert the codes with less efforts. The same thing can be done with other code-snippets as well.
 
-The expression call is the basic building unit of asyn-script code.
+The DO function call is the basic building block of asyn-script code.
 
 
-    f->EXPRESS([this](asys::Executable* executable){
+    f->DO([this](asys::Executable* executable){
        //type C++ code here.
        return asys::CodeFlow::next_;
     })_;
