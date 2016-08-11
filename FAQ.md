@@ -19,7 +19,6 @@ The DO function call is the basic building block of asyn-script code.
 
     f->DO([this](asys::Executable* executable){
        //type C++ code here.
-       return asys::CodeFlow::next_;
     })_;
 
 And the code snippet of creating a asyn-function with pseudo-C++ syntax. 
